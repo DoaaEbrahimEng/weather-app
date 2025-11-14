@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+ />
+    <title>weather App</title>
+</head>
+<body>
+    
+
+<div class="container">
+
+    <div class="header"> 
+        <div class="searchsec">
+            <input type="text" placeholder="search city..."  id="inp">
+            <i class="ri-search-line searchicon " id="searchicon"></i> 
+        </div>
+     </div>
+     <div class="main hide"> 
+         <div class="part1">
+            <div class="p1lf">
+               <div class="p1l">
+                <i class="ri-map-pin-line locationIcon"></i>
+                <div class="cityname"></div>
+
+
+               </div>
+               <div class="description">sddssd</div>
+            </div>
+            <div class="p1r">
+               <div class="date"></div>
+            </div>
+         </div>
+
+         <div class="part2">
+            <div class="p2l">
+                <img src="" alt="" class="imgstat">
+            </div>
+            <div class="p2r">
+                <div class="tempvalue"></div>
+                <div class="namestat"></div>
+            </div>
+         </div>
+         <div class="part3">
+            <div class="p3l">
+                <div class="logo"><i class="ri-contrast-drop-line"></i></div>
+                  <div class="hu">
+                    <div class="humidity">humidity</div>
+                    <div class="humval"></div>
+                  </div>
+            </div>
+            <div class="p3r">
+                <div class="logo"><i class="ri-windy-fill"></i></div>
+                <div class="wind">
+                  <div class="wind">wind speed</div>
+                  <div class="winval"></div>
+                </div>
+            </div>
+         </div>
+     </div>
+    
+
+     <div class="footer hide ">
+        
+       
+               <div class="daynn">
+                   <div class="datenext">23 Mar</div>
+                   <div class="photostat"><img src="images/rain.png" alt=""></div>
+                   <div class="tempnext">10<sup>o</sup></div>
+               </div>
+               
+               <div class="daynn">
+                <div class="datenext">24 Mar</div>
+                <div class="photostat"><img src="images/drizzle.png" alt=""></div>
+                <div class="tempnext">13<sup>o</sup></div>
+               </div>
+            
+               <div class="daynn">
+                <div class="datenext">25 Mar</div>
+                <div class="photostat"><img src="images/clear.png" alt=""></div>
+                <div class="tempnext">22<sup>o</sup></div>
+               </div>
+               
+               <div class="daynn">
+                <div class="datenext">26 Mar</div>
+                <div class="photostat"><img src="images/mist.png" alt=""></div>
+                <div class="tempnext">21<sup>o</sup></div>
+                </div>
+            
+               
+
+
+     </div>
+
+
+    <div class="notfoundsec">
+       
+        <h2 class="sorry hide">sorry can't find location</h2>
+    </div>
+
+</div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
